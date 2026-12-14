@@ -18,6 +18,7 @@ Outside work, I build **on-device AI** end to end, from hand-written phone kerne
 
 #### Elsewhere
 
+- Website: [seshu.dev](https://seshu.dev)
 - Models: [huggingface.co/CuriousDragon](https://huggingface.co/CuriousDragon)
 - Learning site for the engine: [seshuthota.github.io/Aether](https://seshuthota.github.io/Aether/)
 - [LinkedIn](https://www.linkedin.com/in/thotaseshukumar) · seshukumar151@gmail.com
