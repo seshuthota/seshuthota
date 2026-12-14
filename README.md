@@ -1,6 +1,6 @@
 ### Seshu Kumar Thota
 
-I lead the team behind Blue Dart's (DHL Group) EDI integration platform, which carries **18M+ shipment status updates a day** for ~400 partners on Java, Spring Boot and Apache Camel.
+Software engineer with 9 years of building and running large-scale backend systems, and an engineering team lead for the last few of them.
 
 Outside work, I build **on-device AI** end to end, from hand-written phone kernels to trained models and the apps that use them, and I do **mechanistic interpretability** research.
 
@@ -15,10 +15,6 @@ Outside work, I build **on-device AI** end to end, from hand-written phone kerne
 | [**drift**](https://github.com/seshuthota/drift) | An Android keyboard with my own on-device models: a 1.08 MB swipe-typing model trained from scratch (89.4% top-1), next-word prediction, and offline voice input. |
 | [**Flow-SponsorML**](https://github.com/seshuthota/Flow-SponsorML) | A 17M-parameter sponsor-segment detector that runs on the phone, used by the Flow video app and by Morphix. |
 | [**argus**](https://github.com/seshuthota/argus) | A sabotage-risk evaluation harness for LLM agents: 39 multi-turn scenarios across 8 sabotage pathways, with auditable graders. |
-
-#### Open source
-
-- [Apache Camel](https://github.com/apache/camel): 3 merged PRs (camel-as2 HTTP proxy support, connection pooling, camel-core null-body handling)
 
 #### Elsewhere
 
